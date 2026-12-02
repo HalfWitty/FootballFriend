@@ -1639,8 +1639,8 @@ season,week,game_id,market,bet,model_p,market_p,price,fair,bet_at,top_bet,outcom
 2026,13,2026_13_KC_LA,Team total,LA under 20.5,0.462,,,116,134,,,,C,0.0
 2026,13,2026_13_KC_LA,Team total,KC over 22.5,0.443,,,126,145,,,,D,0.0
 2026,13,2026_13_KC_LA,Team total,KC under 22.5,0.557,,,-126,-109,,,,C,0.0
-2026,13,2026_13_DET_ATL,Moneyline,ATL ML,0.3085,0.3085,211.0,224,266,,,,D,0.0
-2026,13,2026_13_DET_ATL,Moneyline,DET ML,0.6915,0.6915,-258.0,-224,-191,,,,C,0.0
+2026,13,2026_13_DET_ATL,Moneyline,ATL ML,0.3094,0.3094,210.0,223,264,,,,D,0.0
+2026,13,2026_13_DET_ATL,Moneyline,DET ML,0.6906,0.6906,-257.0,-223,-190,,,,C,0.0
 2026,13,2026_13_DET_ATL,Spread,ATL +5.5,0.4612,0.4989,-109.0,117,135,,,,D,0.0
 2026,13,2026_13_DET_ATL,Spread,DET -5.5,0.5388,0.5011,-110.0,-117,-102,,,,C,0.0
 2026,13,2026_13_DET_ATL,Total,Over 54.5,0.3775,0.5011,-110.0,165,192,,,,D,0.0
@@ -1689,8 +1689,8 @@ season,week,game_id,market,bet,model_p,market_p,price,fair,bet_at,top_bet,outcom
 2026,13,2026_13_SF_NYG,Team total,NYG under 19.5,0.3473,,,188,220,,,,D,0.0
 2026,13,2026_13_SF_NYG,Team total,SF over 26.5,0.5156,,,-106,108,,,,B,0.0
 2026,13,2026_13_SF_NYG,Team total,SF under 26.5,0.4844,,,106,123,,,,C,0.0
-2026,13,2026_13_LAC_TB,Moneyline,TB ML,0.7353,0.7353,-326.0,-278,-234,,,,D,0.0
-2026,13,2026_13_LAC_TB,Moneyline,LAC ML,0.2647,0.2647,263.0,278,335,,,,D,0.0
+2026,13,2026_13_LAC_TB,Moneyline,TB ML,0.7366,0.7366,-328.0,-280,-235,,,,D,0.0
+2026,13,2026_13_LAC_TB,Moneyline,LAC ML,0.2634,0.2634,265.0,280,338,,,,D,0.0
 2026,13,2026_13_LAC_TB,Spread,TB -6.5,0.532,0.5186,-118.0,-114,101,,,,D,0.0
 2026,13,2026_13_LAC_TB,Spread,LAC +6.5,0.468,0.4814,-101.0,114,131,,,,D,0.0
 2026,13,2026_13_LAC_TB,Total,Over 40.5,0.6219,0.5011,-110.0,-164,-142,,,,C,0.0
@@ -1719,8 +1719,8 @@ season,week,game_id,market,bet,model_p,market_p,price,fair,bet_at,top_bet,outcom
 2026,13,2026_13_PHI_ARI,Team total,ARI under 17.5,0.4994,,,100,115,,,,C,0.0
 2026,13,2026_13_PHI_ARI,Team total,PHI over 21.5,0.5334,,,-114,101,,,,B,0.0
 2026,13,2026_13_PHI_ARI,Team total,PHI under 21.5,0.4666,,,114,132,,,,C,0.0
-2026,13,2026_13_MIA_DEN,Moneyline,DEN ML,0.9,0.9,-1500.0,-900,-641,,,,C,0.0
-2026,13,2026_13_MIA_DEN,Moneyline,MIA ML,0.1,0.1,860.0,900,1438,,,,D,0.0
+2026,13,2026_13_MIA_DEN,Moneyline,DEN ML,0.8921,0.8921,-1300.0,-826,-600,,,,C,0.0
+2026,13,2026_13_MIA_DEN,Moneyline,MIA ML,0.1079,0.1079,790.0,826,1271,,,,D,0.0
 2026,13,2026_13_MIA_DEN,Spread,DEN -16.5,0.3044,0.5,-110.0,229,271,,,,D,0.0
 2026,13,2026_13_MIA_DEN,Spread,MIA +16.5,0.6956,0.5,-110.0,-229,-195,,,,D,0.5
 2026,13,2026_13_MIA_DEN,Total,Over 36.5,0.5525,0.4826,-102.0,-123,-107,va,,,D,0.0
