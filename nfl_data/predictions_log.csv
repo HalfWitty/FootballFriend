@@ -2039,8 +2039,8 @@ season,week,game_id,market,bet,model_p,market_p,price,fair,bet_at,top_bet,outcom
 2026,15,2026_15_NYJ_ARI,Team total,ARI under 19.5,0.478,,,109,126,,,,C,0.0
 2026,15,2026_15_NYJ_ARI,Team total,NYJ over 24.5,0.5822,,,-139,-121,,,,B,0.0
 2026,15,2026_15_NYJ_ARI,Team total,NYJ under 24.5,0.4178,,,139,161,,,,D,0.0
-2026,15,2026_15_DAL_LA,Moneyline,LA ML,0.6519,0.6519,-211.0,-187,-161,,,,D,0.0
-2026,15,2026_15_DAL_LA,Moneyline,DAL ML,0.3481,0.3481,176.0,187,219,,,,D,0.0
+2026,15,2026_15_DAL_LA,Moneyline,LA ML,0.653,0.653,-212.0,-188,-162,,,,D,0.0
+2026,15,2026_15_DAL_LA,Moneyline,DAL ML,0.347,0.347,177.0,188,221,,,,D,0.0
 2026,15,2026_15_DAL_LA,Spread,LA -3.5,0.5589,0.5076,-113.0,-127,-110,,,,D,0.0
 2026,15,2026_15_DAL_LA,Spread,DAL +3.5,0.4411,0.4924,-106.0,127,146,,,,D,0.0
 2026,15,2026_15_DAL_LA,Total,Over 51.5,0.505,0.5011,-110.0,-102,113,,,,D,0.0
